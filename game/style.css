@@ -1,0 +1,40 @@
+/* Lantern Drift — page chrome around the canvas. The game itself is
+   drawn on the canvas; this stylesheet only centers it on a dark page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05070f;
+  color: #cfe3ff;
+  font-family: "Segoe UI", Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border: 2px solid #2b4a7a;
+  border-radius: 10px;
+  background: #070b1a;
+  box-shadow: 0 0 42px rgba(64, 140, 255, 0.25), 0 0 90px rgba(255, 190, 80, 0.08);
+  cursor: crosshair;
+  touch-action: none;
+}
+
+#help {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #7d94bd;
+}
